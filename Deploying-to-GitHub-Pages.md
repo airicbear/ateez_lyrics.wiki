@@ -16,11 +16,22 @@ Unstage all changes:
 git reset
 ```
 
-Commit the `build/web` directory:
+Add the `build/web` directory:
 
 ```
 git add build/web --force
+```
+
+Remove all the `.DS_Store` files from the staged changes and edit the `index.html` file so that it has `<base href="/ateez_lyrics/" />` and then commit the changes:
+
+```
 git commit -m "Initial commit"
+```
+
+(Optional) Rebase to `origin/gh-pages`:
+
+```
+git rebase origin/gh-pages
 ```
 
 Push the changes:
