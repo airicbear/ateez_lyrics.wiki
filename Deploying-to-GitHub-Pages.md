@@ -40,6 +40,12 @@ Push the changes:
 git subtree push --prefix build/web origin gh-pages
 ```
 
+If you need to force push then try:
+
+```
+git push origin `git subtree split --prefix build/web gh-pages`:gh-pages --force 
+```
+
 Reference:
 
 - https://gist.github.com/cobyism/4730490
