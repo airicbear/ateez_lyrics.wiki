@@ -28,6 +28,8 @@ Remove all the `.DS_Store` files from the staged changes and edit the `index.htm
 git commit -m "Initial commit"
 ```
 
+> Note: The Conventional Commits Git Hook may affect Git commits from working. To disable, comment out the code in the main function in `tools/git_hooks.dart`.
+
 (Optional) Rebase to `origin/gh-pages`:
 
 ```
